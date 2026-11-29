@@ -10,6 +10,7 @@ COPY root /
 # Set up
 RUN \
 echo "*** update packages and install monit ****" && \
+	apk upgrade --no-cache && \
 	apk add --no-cache monit && \
 echo "*** set permissions ***" && \
 	chmod 600 /etc/monitrc 
