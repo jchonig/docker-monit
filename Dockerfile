@@ -5,7 +5,7 @@ ENV \
 	MMONIT_URL=
 
 # Add configuration files
-COPY root /
+COPY --chmod=u=rwX,go=rX root /
 
 # Set up
 RUN \
