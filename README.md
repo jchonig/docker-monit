@@ -5,6 +5,14 @@ of monitoring other containers.
 
 Image hosted at: `ghcr.io/jchonig/monit`
 
+Tags:
+
+* `latest`: the newest build.
+* `5.35.2`: the newest build with that Monit version.
+* `5.35`: the newest build in that Monit series. Pin this to
+  get rebuilds and fixes without moving to a new Monit series,
+  which can change behavior.
+
 ## Usage
 
 ### docker
